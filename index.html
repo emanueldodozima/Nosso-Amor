@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Começo ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff4d88,#ff80ab);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+overflow:auto;
+padding-top:10px;
+}
+
+.container{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+width:90%;
+max-width:400px;
+text-align:center;
+color:white;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+h1{
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+font-size:18px;
+text-align:center;
+margin-bottom:15px;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:12px;
+background:white;
+color:#ff4d88;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+#site{
+display:none;
+}
+
+.erro{
+margin-top:10px;
+color:#ffeaea;
+}
+
+.cora{
+position:absolute;
+font-size:25px;
+animation:cair 8s linear infinite;
+opacity:.7;
+}
+
+@keyframes cair{
+0%{
+transform:translateY(-100px);
+}
+100%{
+transform:translateY(110vh);
+}
+}
+.foto{
+    width: 250px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 15px;
+    margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div id="login" class="container">
+<h1>🔒 Nosso Começo ❤️</h1>
+<p>Digite a senha do nosso amor</p>
+
+<input type="password" id="senha" placeholder="Senha">
+
+<button onclick="entrar()">Entrar ❤️</button>
+
+<p class="erro" id="erro"></p>
+</div>
+
+<div id="site" class="container">
+<h1>❤️ Emilly ❤️</h1>
+
+<h2>Bem-vinda, meu amor!</h2>
+
+<p style="margin-top:15px;">
+Se você está vendo isso, é porque encontrou a chave do nosso amor. 💖
+</p>
+
+<p style="margin-top:20px;">
+Desde <b>15/05/2026</b> eu sou a pessoa mais feliz do mundo por ter você comigo.
+</p>
+
+<h3 style="margin-top:25px;">
+Eu te amo infinitamente! ❤️
+</h3>
+<br><br>
+
+<button onclick="mostrarMomentos()">
+📸 Nossos Momentos
+</button>
+
+<br><br>
+
+<button onclick="mostrarCartinhas()">
+💌 Cartinhas
+</button>
+
+<br><br>
+
+<button onclick="alert('Eu amo a pessoa incrível que você é: carinhosa, forte e cheia de qualidades.Acima de tudo, eu amo você simplesmente por ser você. Com suas qualidades, seus jeitos, suas manias e tudo o que faz de você a pessoa mais importante da minha vida. ❤️')">
+🌹 Motivos pelos quais eu te amo
+</button>
+
+<br><br>
+
+<button onclick="alert('A maior surpresa ainda está por vir... 🎁')">
+🎁 Surpresa Final
+</button>
+</div>
+<div id="cartinhas" style="display:none;">
+
+<h1>💌 Cartinhas 💌</h1>
+
+<button onclick="alert('Meu amor, obrigado por fazer meus dias mais felizes. Eu te amo mais do que consigo explicar. ❤️')">
+💌 Cartinha 1
+</button>
+
+<br><br>
+
+<button onclick="alert('Desde que você entrou na minha vida, tudo ficou mais bonito. 🌹')">
+💌 Cartinha 2
+</button>
+
+<br><br>
+
+<button onclick="alert('Seu sorriso é o meu lugar favorito no mundo inteiro. 😊❤️')">
+💌 Cartinha 3
+</button>
+
+<br><br>
+
+<button onclick="alert('Mesmo nos dias difíceis, pensar em você me dá forças para continuar. 💖')">
+💌 Cartinha 4
+</button>
+
+<br><br>
+
+<button onclick="alert('Prometo sempre cuidar de você, te respeitar e fazer o possível para te ver feliz. Eu te amo! 💍❤️')">
+💌 Cartinha 5
+</button>
+
+<br><br>
+
+<button onclick="voltar()">
+⬅️ Voltar
+</button>
+
+<br><br>
+
+<button onclick="alert('Seu sorriso é uma das coisas mais lindas que eu já vi. 😊❤️')">
+💌 Cartinha 6
+</button>
+
+<br><br>
+
+<button onclick="alert('Quero viver muitos momentos ao seu lado e criar memórias inesquecíveis. 💞')">
+💌 Cartinha 7
+</button>
+
+<br><br>
+
+<button onclick="alert('Não importa a distância, meu coração sempre vai pertencer a você. ❤️‍🩹')">
+💌 Cartinha 8
+</button>
+
+<br><br>
+<button onclick="alert('Desde que você entrou na minha vida, tudo ficou mais bonito. ❤️')">
+💌 Cartinha 9
+</button>
+
+<br><br>
+
+<button onclick="alert('idependente de qual quer coisa te amarei, mesmo que as vezes você duvide, eu te direi com certeza que vou ate o fiz por vc. 🫂❤️')">
+💌 Cartinha 10
+</button>
+
+<br><br>
+
+<button onclick="alert('Princesa, eu te amo infinitamente. Obrigado por cada sorriso, cada conversa e por fazer meu coração tão feliz. Feliz por viver essa história com você desde 15/05/2026. ❤️🌹')">
+💌 Cartinha 11
+</button>
+
+<br><br>
+</div>
+<div id="momentos" class="container" style="display:none;">
+
+<h1>📸 Nossos Momentos ❤️</h1>
+
+<p>Os momentos mais especiais da nossa história.</p>
+
+<img src="fotos/foto1.jpg" class="foto"><br><br>
+
+<img src="fotos/foto2.jpg" class="foto"><br><br>
+
+<img src="fotos/foto3.jpg" class="foto"><br><br>
+
+<img src="fotos/foto4.jpg" class="foto"><br><br>
+
+<img src="fotos/foto5.jpg" class="foto"><br><br>
+
+<button onclick="voltarMomentos()">
+⬅️ Voltar
+</button>
+
+</div>
+<script>
+  function mostrarMomentos(){
+    document.getElementById("site").style.display = "none";
+    document.getElementById("momentos").style.display = "block";
+}
+
+function voltarMomentos(){
+    document.getElementById("momentos").style.display = "none";
+    document.getElementById("site").style.display = "block";
+}
+function mostrarCartinhas(){
+
+document.getElementById("site").style.display="none";
+document.getElementById("cartinhas").style.display="block";
+
+}
+
+function voltar(){
+
+document.getElementById("cartinhas").style.display="none";
+document.getElementById("site").style.display="block";
+
+}
+function entrar(){
+
+let senha=document.getElementById("senha").value;
+
+if(senha==="0124"){
+document.getElementById("login").style.display="none";
+document.getElementById("site").style.display="block";
+}else{
+document.getElementById("erro").innerHTML="💔 Senha incorreta.";
+}
+
+}
+
+for(let i=0;i<30;i++){
+
+let c=document.createElement("div");
+
+c.className="cora";
+
+c.innerHTML="❤️";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.animationDuration=(4+Math.random()*6)+"s";
+
+c.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(c);
+
+}
+
+</script>
+
+</body>
+</html>
